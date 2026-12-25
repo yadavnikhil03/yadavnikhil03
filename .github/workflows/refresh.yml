@@ -14,9 +14,9 @@ jobs:
       - env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_LOGIN: ${{ github.repository_owner }}
-        run: python3 scripts/generate_stats.py
+        run: python3 scripts/draw_scenes.py
       - run: |
-          FILES="stats.svg streak.svg langs.svg year.svg hd-*.svg"
+          FILES="scenes"
           [ -z "$(git status --porcelain -- $FILES)" ] && exit 0
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
