@@ -16,6 +16,7 @@ import json
 import os
 import random
 import re
+import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
@@ -23,6 +24,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IST = timezone(timedelta(hours=5, minutes=30))
 LOGIN = os.environ.get("GH_LOGIN", "yadavnikhil03")
 COUNTER = "https://visitor-badge.laobi.icu/badge?query_only=true&page_id=" + os.environ.get("COUNTER_ID", f"{LOGIN}.{LOGIN}")
+LAST = f"https://raw.githubusercontent.com/{LOGIN}/{LOGIN}/live/gaze.svg"
 W, H = 1000, 600
 FACE = (100, 128, 336, 180)         # the part of avatar.jpg that face.webp shows; the eyes below use avatar pixels
 SKIN, INK = "#dac8d4", "#130c14"
@@ -137,9 +139,18 @@ def get(url, headers=None, data=None):
 
 
 def count_visits():
-    numbers = re.findall(r">([\d,]+)</text>", get(COUNTER))
+    """The counter errors until a page has its first visit, and now and then after. Fall back to the last number shown."""
+    try:
+        numbers = re.findall(r">([\d,]+)</text>", get(COUNTER))
+    except OSError:
+        numbers = []
     if not numbers:
-        raise SystemExit("the counter returned no number")      # keeps the last good image
+        try:
+            numbers = re.findall(r'aria-label="([\d,]+) profile visits', get(LAST))
+        except urllib.error.HTTPError as e:
+            if e.code != 404:
+                raise
+            numbers = ["0"]         # nothing published yet
     return int(numbers[-1].replace(",", ""))
 
 
