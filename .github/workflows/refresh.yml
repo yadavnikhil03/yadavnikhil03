@@ -1,7 +1,8 @@
 name: refresh
 on:
   schedule:
-    - cron: "23 * * * *"
+    # GitHub starts scheduled runs late and skips some, so ask more often than needed.
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -18,7 +19,7 @@ jobs:
           GH_LOGIN: ${{ github.repository_owner }}
         run: mkdir "$RUNNER_TEMP/live" && python3 scripts/draw_gaze.py --out "$RUNNER_TEMP/live/gaze.svg"
       # The image lives alone on its own branch, always as a single commit, so
-      # hourly updates never pile up in the history.
+      # frequent updates never pile up in the history.
       - run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
