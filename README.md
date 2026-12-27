@@ -1,36 +1,19 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./scenes/room-dark.svg">
-  <img src="./scenes/room-light.svg" width="100%" alt="Nikhil. A student sits at a desk with a single pawn. The shadow it casts on the wall is a king.">
-</picture>
+<img src="https://raw.githubusercontent.com/yadavnikhil03/yadavnikhil03/live/gaze.svg" width="100%" alt="A boy rests his chin on his hand. His eyes open, drift away, then settle on you. Below him, the number of visits to this profile.">
 
-Observe. Understand. Adapt.
+# Nikhil
 
 CA student. I build web applications, modify Android, and experiment with automation and AI.<br>
-Python, JavaScript, TypeScript, React, Node.js, Docker, Git, Linux.
+Mostly in Python, JavaScript, TypeScript, React and Node.js, on Linux and Docker.
+
+| Project | | Stars |
+|:--|:--|--:|
+| **[Play-integrity-fix-guide](https://github.com/yadavnikhil03/Play-integrity-fix-guide)** | Strong Integrity on custom ROMs and rooted devices. | <!-- stars:Play-integrity-fix-guide -->233 |
+| **[GameUnlocker](https://github.com/yadavnikhil03/GameUnlocker)** | 90 FPS and higher in BGMI, PUBG and other games. | <!-- stars:GameUnlocker -->54 |
+| **[SwapBoost-Pro](https://github.com/yadavnikhil03/SwapBoost-Pro)** | Persistent zRAM and swapfile tuning for Android. | <!-- stars:SwapBoost-Pro -->23 |
+| **[CMF-Phone-2-Pro-Guide](https://github.com/yadavnikhil03/CMF-Phone-2-Pro-Guide)** | Bootloader unlock, custom ROMs and root, start to finish. | <!-- stars:CMF-Phone-2-Pro-Guide -->19 |
+| **[CozyPixels](https://github.com/yadavnikhil03/CozyPixels)** | Wallpapers, gathered over a year. | <!-- stars:CozyPixels -->4 |
+| **[Crunchyroll-Desktop-App](https://github.com/yadavnikhil03/Crunchyroll-Desktop-App)** | An unofficial Windows app for watching anime. | <!-- stars:Crunchyroll-Desktop-App -->2 |
 
 [nikhil181245@gmail.com](mailto:nikhil181245@gmail.com)
 
-## Pieces
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./scenes/pieces-dark.svg">
-  <img src="./scenes/pieces-light.svg" width="100%" alt="Six chess pieces, one for each project below, with its GitHub star count.">
-</picture>
-
-| | Project | |
-|:-:|:--|:--|
-| ♚&#xFE0E; | **[Play-integrity-fix-guide](https://github.com/yadavnikhil03/Play-integrity-fix-guide)** | Strong Integrity on custom ROMs and rooted devices. |
-| ♛&#xFE0E; | **[GameUnlocker](https://github.com/yadavnikhil03/GameUnlocker)** | 90 FPS and higher in BGMI, PUBG and other games. |
-| ♜&#xFE0E; | **[SwapBoost-Pro](https://github.com/yadavnikhil03/SwapBoost-Pro)** | Persistent zRAM and swapfile tuning for Android. |
-| ♝&#xFE0E; | **[CMF-Phone-2-Pro-Guide](https://github.com/yadavnikhil03/CMF-Phone-2-Pro-Guide)** | Bootloader unlock, custom ROMs and root, start to finish. |
-| ♞&#xFE0E; | **[CozyPixels](https://github.com/yadavnikhil03/CozyPixels)** | Wallpapers, gathered over a year. |
-| ♟&#xFE0E; | **[Crunchyroll-Desktop-App](https://github.com/yadavnikhil03/Crunchyroll-Desktop-App)** | An unofficial Windows app for watching anime. |
-
-## Record
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./scenes/record-dark.svg">
-  <img src="./scenes/record-light.svg" width="100%" alt="A year of contributions drawn as a single line between black and white, with streaks and top languages.">
-</picture>
-
-<sub>Redrawn daily by [this script](./scripts/draw_scenes.py).</sub>
+<img src="https://visitor-badge.laobi.icu/badge?page_id=yadavnikhil03.yadavnikhil03" width="1" height="1" alt="">
