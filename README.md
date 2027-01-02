@@ -9,7 +9,7 @@ Mostly in Python, JavaScript, TypeScript, React and Node.js, on Linux and Docker
 |:--|:--|--:|
 | **[Play-integrity-fix-guide](https://github.com/yadavnikhil03/Play-integrity-fix-guide)** | Strong Integrity on custom ROMs and rooted devices. | <!-- stars:Play-integrity-fix-guide -->235 |
 | **[GameUnlocker](https://github.com/yadavnikhil03/GameUnlocker)** | 90 FPS and higher in BGMI, PUBG and other games. | <!-- stars:GameUnlocker -->56 |
-| **[SwapBoost-Pro](https://github.com/yadavnikhil03/SwapBoost-Pro)** | Persistent zRAM and swapfile tuning for Android. | <!-- stars:SwapBoost-Pro -->23 |
+| **[SwapBoost-Pro](https://github.com/yadavnikhil03/SwapBoost-Pro)** | Persistent zRAM and swapfile tuning for Android. | <!-- stars:SwapBoost-Pro -->24 |
 | **[CMF-Phone-2-Pro-Guide](https://github.com/yadavnikhil03/CMF-Phone-2-Pro-Guide)** | Bootloader unlock, custom ROMs and root, start to finish. | <!-- stars:CMF-Phone-2-Pro-Guide -->19 |
 | **[CozyPixels](https://github.com/yadavnikhil03/CozyPixels)** | Wallpapers, gathered over a year. | <!-- stars:CozyPixels -->5 |
 | **[Crunchyroll-Desktop-App](https://github.com/yadavnikhil03/Crunchyroll-Desktop-App)** | An unofficial Windows app for watching anime. | <!-- stars:Crunchyroll-Desktop-App -->2 |
